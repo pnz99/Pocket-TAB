@@ -11,9 +11,9 @@
 <p>トラック分離は端末内でDemucsのAIモデルを実行します。開始時にHugging Faceから約136MBのモデルを取得するため、IPアドレス等の通常の通信情報が配布先へ送信されます。音源を配布先へアップロードする処理はありません。モデルは再利用のためブラウザにキャッシュする場合があります。分離した音源とミックス設定も端末内のIndexedDBに保存します。</p>
 <p><a href="https://huggingface.co/StemSplitio/htdemucs-6s-onnx">使用モデルとMITライセンス</a> ／ <a href="stem-licenses.txt">ライセンス表記</a> ／ <a href="https://huggingface.co/privacy">Hugging Faceプライバシーポリシー</a></p>
 <h2>YouTubeの利用</h2>
-<p>YouTube機能にはYouTube API Services（公式の埋め込みプレーヤー）を使用します。同意して動画を読み込むと、端末のIPアドレス、ブラウザ情報、参照元、動画ID、再生操作などがYouTube / Googleへ送信され、第三者のCookie等が使用される場合があります。動画・広告・アカウント情報の取り扱いはGoogleのポリシーに従います。YouTube機能を利用することで<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>に拘束されることに同意します。</p>
+<p>「動画で再生」にはYouTube API Services（公式の埋め込みプレーヤー）を使用します。動画を読み込むと、端末のIPアドレス、ブラウザ情報、参照元、動画ID、再生操作などがYouTube / Googleへ送信され、第三者のCookie等が使用される場合があります。動画・広告・アカウント情報の取り扱いはGoogleのポリシーに従います。YouTube機能を利用することで<a href="https://www.youtube.com/t/terms">YouTube利用規約</a>に拘束されることに同意します。</p>
 <p><a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a> ／ <a href="https://www.youtube.com/t/terms">YouTube利用規約</a></p>
-<p>動画・音声をダウンロード、抽出、保存する機能はありません。動画IDと開始位置は利用者が指定した譜面設定として保存し、動画本体やYouTubeアカウント情報は保存しません。YouTubeへのログイン情報を要求することもありません。</p>
+<p>「MP3で取り込む」は、接続設定で指定した変換サーバーへ動画ID・接続キーと通信情報を送信します。変換サーバーがYouTubeから音声を取得してMP3に変換し、端末内のIndexedDBへ取り込みます。サーバー上の一時音源は取得・キャンセル後に削除し、放置された処理も自動削除します。接続先URLと接続キーは端末のローカルストレージに保存します。取り込んだMP3は「保存した音源」から削除できます。対象動画の権利・利用条件に沿って利用してください。</p>
 <h2>保存データの削除・問い合わせ</h2>
 <p>YouTubeリンクは音源画面の「解除」で削除できます。端末のブラウザ設定からこのサイトのデータを消すと、保存済みの譜面・設定・同意記録を削除できます。必要な譜面は先に保存してください。Googleアカウント側の情報はGoogleの設定から管理してください。</p>
 <p>問い合わせ：<a href="https://github.com/pnz99/Pocket-TAB/issues">Pocket TABのGitHub Issues</a>。公開される場所なので、個人情報は記載しないでください。</p>
