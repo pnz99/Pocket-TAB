@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<script type="module" crossorigin src="./assets/index-CkXGGNLI.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-CHCliyPu.css">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubdeck | YouTube 音声差し替え</title>
+<main>
+<header><b><i></i>Dubdeck</b><small>YOUTUBE MIXER</small></header>
+<h1>動画の音声を差し替える</h1>
+<p>左の映像に、右の動画の音声を合わせて再生します。</p>
+<form>
+<div id="tracks"></div>
+<button type="button" id="swap" title="映像と音声を入れ替える" aria-label="映像と音声を入れ替える">⇄</button>
+<button id="load">2本を読み込む</button>
+</form>
+<section>
+<div id="status" role="status">YouTube の URL を2本入力してください</div>
+<div class="controls">
+<button disabled id="play">▶　再生</button>
+<time id="now">0:00</time>
+<input disabled type="range" id="seek" aria-label="再生位置" min="0" max="1" step="0.1" value="0">
+<time id="end">0:00</time>
+</div>
+<div class="adjust">音声の開始位置 <button id="minus">−0.1秒</button><output>+0.0 秒</output><button id="plus">+0.1秒</button><button id="reset">リセット</button></div>
+</section>
+<footer>URL の開始時間に対応。埋め込み可能な通常動画を使用してください。広告や通信状況により音がずれる場合があります。</footer>
+</main>
+</html>
