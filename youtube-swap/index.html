@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja">
-<script type="module" crossorigin src="./assets/index-DbYhVusa.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-Dd68B7Fk.css">
+<script type="module" crossorigin src="./assets/index-C_XvSu0N.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-CujeLBD1.css">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,6 +15,16 @@
 <button type="button" id="swap" title="映像と音声を入れ替える" aria-label="映像と音声を入れ替える">⇄</button>
 <button id="load">2本を読み込む</button>
 </form>
+<section id="tempo">
+<strong>テンポを合わせる</strong>
+<div class="beats">
+<label>DST <input type="number" inputmode="decimal" min="20" max="400" step="any" placeholder="BPM" id="dst"><button type="button" id="tap0">タップ</button></label>
+<label>SRC <input type="number" inputmode="decimal" min="20" max="400" step="any" placeholder="BPM" id="src"><button type="button" id="tap1">タップ</button></label>
+</div>
+<div id="ratio" role="status"></div>
+<small>YouTube は手入力または拍に合わせて4回以上タップ。自動解析は下のファイル選択から。</small>
+<button id="normal">等速に戻す</button>
+</section>
 <section>
 <div id="status" role="status">YouTube の URL を2本入力してください</div>
 <div class="controls">
@@ -31,6 +41,8 @@
 <p>端末内のファイルを選択してください。YouTube URL から直接保存はできません。処理は端末内で完結します。</p>
 <label>映像（MP4・MOV）<input type="file" id="movie" accept="video/mp4,video/quicktime,.mov"></label>
 <label>音声（動画・M4A・MP3）<input type="file" id="sound" accept="video/mp4,video/quicktime,audio/mp4,audio/mpeg,.m4a,.mov"></label>
+<button id="detect">BPM を自動抽出</button>
+<p id="analysis" role="status">各ファイルの先頭90秒までを解析し、上のBPM欄に反映します。</p>
 <p>上の音声調整を反映します。プラスで音声の冒頭をカット、マイナスで音声を遅らせます。URL の開始時間は反映されません。</p>
 <button id="merge">MP4 を作成</button>
 <p id="result" role="status"></p>
