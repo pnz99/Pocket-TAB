@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja">
-<script type="module" crossorigin src="./assets/index-CJh7M52A.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-DYUdfL2L.css">
+<script type="module" crossorigin src="./assets/index-CzL-Lg4-.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-CHskF7Sy.css">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -35,9 +35,9 @@
 </div>
 <div class="adjust">音声の開始位置 <button id="minus">−0.1秒</button><output>+0.0 秒</output><button id="plus">+0.1秒</button><button id="reset">リセット</button></div>
 <div class="offset-track">
-<input id="offset" type="range" aria-label="音声の開始位置（秒）" min="-60" max="60" step="0.1" value="0">
-<div><span id="low">−60秒</span><span>0</span><span id="high">+60秒</span></div>
-<small>左で音声を遅らせる ／ 右で冒頭をカット<br>横にスライド、またはホイールで調整</small>
+<div class="zoom"><time id="position"></time><button id="fit">全体</button><button id="out" aria-label="縮小">−</button><button id="in" aria-label="拡大">＋</button></div>
+<canvas id="offset" tabindex="0" aria-label="タイムライン。左右キーで再生位置、Shiftと左右キーで音声位置を調整"></canvas>
+<small>上段を横にドラッグして全体を移動。下段は音声だけ移動します。左に動かすと音声の冒頭をカット、右で遅らせます。</small>
 </div>
 </section>
 <footer>URL の開始時間に対応。埋め込み可能な通常動画を使用してください。広告や通信状況により音がずれる場合があります。</footer>
