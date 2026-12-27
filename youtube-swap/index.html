@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja">
-<script type="module" crossorigin src="./assets/index-CkXGGNLI.js"></script>
-<link rel="stylesheet" crossorigin href="./assets/index-CHCliyPu.css">
+<script type="module" crossorigin src="./assets/index-DbYhVusa.js"></script>
+<link rel="stylesheet" crossorigin href="./assets/index-Dd68B7Fk.css">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -26,5 +26,17 @@
 <div class="adjust">音声の開始位置 <button id="minus">−0.1秒</button><output>+0.0 秒</output><button id="plus">+0.1秒</button><button id="reset">リセット</button></div>
 </section>
 <footer>URL の開始時間に対応。埋め込み可能な通常動画を使用してください。広告や通信状況により音がずれる場合があります。</footer>
+<section id="export">
+<h2>MP4 にまとめて保存</h2>
+<p>端末内のファイルを選択してください。YouTube URL から直接保存はできません。処理は端末内で完結します。</p>
+<label>映像（MP4・MOV）<input type="file" id="movie" accept="video/mp4,video/quicktime,.mov"></label>
+<label>音声（動画・M4A・MP3）<input type="file" id="sound" accept="video/mp4,video/quicktime,audio/mp4,audio/mpeg,.m4a,.mov"></label>
+<p>上の音声調整を反映します。プラスで音声の冒頭をカット、マイナスで音声を遅らせます。URL の開始時間は反映されません。</p>
+<button id="merge">MP4 を作成</button>
+<p id="result" role="status"></p>
+<video controls playsinline hidden></video>
+<a hidden id="save" download="Dubdeck.mp4">MP4 をダウンロード ↓</a>
+</section>
+<footer><a href="../media-licenses.txt">ライセンス</a></footer>
 </main>
 </html>

@@ -1,6 +1,6 @@
 
 const PREFIX = "pocket-tab:%2FPocket-TAB%2F:";
-const CACHE = PREFIX + "my5nbf3a";
+const CACHE = PREFIX + "my5nka06";
 const BASE = "/Pocket-TAB/";
 const INDEX = BASE + 'index.html';
 const FILES = ["/Pocket-TAB/index.html","/Pocket-TAB/assets/index-Bbat86PJ.css","/Pocket-TAB/assets/index-DBHeOVbx.js","/Pocket-TAB/assets/pdf-Co8ayXJo.js","/Pocket-TAB/assets/src-0dwFd49h.js","/Pocket-TAB/assets/beat.worker-EOiireXm.js","/Pocket-TAB/assets/ort-wasm-simd-threaded-DN_1uOdW.mjs","/Pocket-TAB/assets/ort-wasm-simd-threaded-qh98TCA_.wasm","/Pocket-TAB/assets/separate.worker-DB8UvFkE.js","/Pocket-TAB/manifest.webmanifest","/Pocket-TAB/icon.svg","/Pocket-TAB/icon-192.png","/Pocket-TAB/icon-512.png","/Pocket-TAB/apple-touch-icon.png","/Pocket-TAB/privacy.html","/Pocket-TAB/stem-licenses.txt","/Pocket-TAB/media-licenses.txt"];
